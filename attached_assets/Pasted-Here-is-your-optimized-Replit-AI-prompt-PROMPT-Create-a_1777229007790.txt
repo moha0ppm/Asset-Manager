@@ -1,0 +1,105 @@
+Here is your optimized Replit AI prompt:
+
+PROMPT:
+Create a complete, professional restaurant website for a small local Moroccan restaurant called “Dar Zitoun” (translates to “House of Olive”) using only pure HTML, CSS, and JavaScript — no frameworks, no backend.
+
+DESIGN REQUIREMENTS:
+	•	Mobile-first responsive design that looks perfect on all screen sizes
+	•	Color palette: warm terracotta (#C0522B), deep olive green (#4A5E3A), cream/off-white (#FAF6F0), and gold accent (#D4A843)
+	•	Typography: Use Google Fonts — “Playfair Display” for headings, “Lato” for body text
+	•	Smooth scroll behavior across all sections
+	•	Subtle fade-in animations using Intersection Observer API (no libraries)
+	•	Sticky navbar that changes background on scroll
+	•	Clean, elegant UI/UX appropriate for a food business
+
+WEBSITE STRUCTURE — BUILD EXACTLY THESE SECTIONS IN ORDER:
+1. NAVBAR
+	•	Restaurant logo (text-based: “Dar Zitoun” with a small olive emoji 🫒)
+	•	Navigation links: Home, Menu, About, Contact
+	•	Hamburger menu for mobile (toggle with JavaScript)
+	•	Sticky on scroll with background blur effect
+2. HERO SECTION
+	•	Full-viewport height
+	•	Background: a warm gradient overlay (terracotta to dark olive) over a placeholder image (use https://source.unsplash.com/1600x900/?moroccan,food as the background-image)
+	•	Large centered headline: “Authentic Moroccan Flavors, Made with Love”
+	•	Subtext: “Homemade tagines, fresh juices & traditional bites — in the heart of Casablanca”
+	•	CTA button: “Explore Our Menu” (smooth scrolls to menu section)
+3. ABOUT SECTION
+	•	Two-column layout (text left, decorative right on desktop; stacked on mobile)
+	•	Short paragraph about the restaurant story
+	•	3 icon-based feature cards below: 🫒 Fresh Ingredients / 🍽️ Family Recipes / 📍 Local & Authentic
+4. MENU SECTION (LA CARTE)
+	•	Section title: “Notre Carte” with a decorative underline
+	•	Category filter tabs: All / Starters / Main Dishes / Drinks / Desserts
+	•	JavaScript-powered tab filtering (show/hide cards by category, no page reload)
+	•	Menu items displayed in a CSS Grid (3 columns desktop, 2 tablet, 1 mobile)
+	•	Each menu card must include:
+	•	Food emoji or placeholder image
+	•	Item name (bold)
+	•	Short description (italic, muted color)
+	•	Price in MAD (highlighted in gold/terracotta)
+USE THESE EXACT MENU ITEMS:
+Starters:
+	•	Briouates au fromage — Crispy pastry filled with spiced cheese — 18 MAD
+	•	Salade marocaine — Fresh tomato, cucumber & herbs salad — 15 MAD
+	•	Soupe Harira — Traditional lentil & tomato soup — 20 MAD
+Main Dishes:
+	•	Tagine Poulet-Citron — Slow-cooked chicken with preserved lemon & olives — 65 MAD
+	•	Tagine Kefta — Spiced meatballs in tomato sauce — 60 MAD
+	•	Couscous Maison — Friday special: vegetables & tender lamb — 70 MAD
+	•	Pastilla au Poulet — Sweet & savory pigeon-style pie — 55 MAD
+Drinks:
+	•	Thé à la Menthe — Fresh mint tea, served in traditional glass — 12 MAD
+	•	Jus d’Orange Frais — Freshly squeezed orange juice — 15 MAD
+	•	Limonade Maison — Homemade lemon & ginger lemonade — 18 MAD
+Desserts:
+	•	Chebakia — Honey-dipped sesame cookies — 10 MAD
+	•	Cornes de Gazelle — Almond-filled crescent pastries — 12 MAD
+	•	Crème Caramel Maison — Homemade vanilla caramel flan — 20 MAD
+5. CONTACT SECTION
+	•	Clean card-based layout with three contact cards side by side (stacked on mobile):
+	•	📞 Phone: +212 6 12 34 56 78
+	•	📸 Instagram: @darzitoun.casa (clickable link)
+	•	📍 Address: 12 Rue des Oliviers, Quartier Racine, Casablanca, Maroc
+	•	Below the cards: embed a Google Maps iframe for Casablanca city center (use a standard public embed URL)
+6. FOOTER
+	•	Dark background (deep olive green)
+	•	Restaurant name + tagline
+	•	Copyright: © 2025 Dar Zitoun. Tous droits réservés.
+
+JAVASCRIPT REQUIREMENTS:
+	•	Hamburger menu toggle for mobile nav
+	•	Sticky navbar background change on scroll (adds .scrolled class)
+	•	Menu category tab filtering (active tab style + show/hide cards)
+	•	Smooth scroll for all anchor links
+	•	Intersection Observer for fade-in animation on sections as they enter viewport
+
+CSS REQUIREMENTS:
+	•	CSS custom properties (variables) for all colors, fonts, and spacing — placed at the top of the :root block so the site can be rebranded by changing only those values
+	•	Full mobile responsiveness using media queries (breakpoints: 768px and 1024px)
+	•	Card hover effects (subtle lift + shadow)
+	•	Button hover transitions
+	•	No external CSS libraries — everything hand-written
+
+CODE STRUCTURE:
+	•	Single index.html file
+	•	All CSS inside a <style> tag in the <head>
+	•	All JavaScript inside a <script> tag before </body>
+	•	Add clear comments like /* === SECTION: MENU === */ throughout the code
+	•	Keep variable names and class names in English, text content in French/Arabic as shown
+
+REUSABILITY NOTE — ADD THIS AS A COMMENT AT THE TOP OF THE FILE:
+
+<!-- 
+  RESTAURANT WEBSITE TEMPLATE
+  To customize for a different restaurant, change:
+  1. Restaurant name in navbar, hero, and footer
+  2. Colors in :root CSS variables
+  3. Menu items in the HTML menu cards
+  4. Contact details in the contact section
+  5. Google Maps embed src URL
+  6. Hero background image URL
+-->
+
+
+Generate the complete, fully working code now. Do not truncate or summarize — output the entire file from <!DOCTYPE html> to </html>.

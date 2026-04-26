@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Dar Zitoun"
+version = "1.0.0"
+id = "artifacts/dar-zitoun"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22382
+
+[services.development]
+run = "pnpm --filter @workspace/dar-zitoun run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/dar-zitoun", "run", "build" ]
+publicDir = "artifacts/dar-zitoun/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22382"
+BASE_PATH = "/"

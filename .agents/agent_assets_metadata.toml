@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "0QCXeVGDhbZ2dJSQdFXtG"
+uri = "file://artifacts/dar-zitoun/src/assets/hero.png"
+type = "image"
+title = "Moroccan tagine meal hero"
+
+[[generated]]
+id = "yMLeJIdAaXUCbPNUUw2Hp"
+uri = "file://artifacts/dar-zitoun/src/assets/about.png"
+type = "image"
+title = "Moroccan tea pot zellige"
